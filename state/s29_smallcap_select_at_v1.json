@@ -1,15 +1,8 @@
 {
  "strategy_id": "s29_smallcap_select@v1",
  "init_capital": 100000.0,
- "cash": 80111.0,
+ "cash": 81947.08,
  "positions": {
-  "sz000002": {
-   "code": "sz000002",
-   "shares": 600,
-   "avg_cost": 3.29,
-   "buy_date": "2026-08-06",
-   "highest_close": 4.26
-  },
   "sh600061": {
    "code": "sh600061",
    "shares": 100,
@@ -47,7 +40,7 @@
   }
  },
  "frozen": false,
- "nav": 0.9713,
+ "nav": 0.974861,
  "nav_history": [
   [
    "2026-07-27",
@@ -240,38 +233,13 @@
   [
    "2026-11-25",
    0.9713
+  ],
+  [
+   "2026-12-03",
+   0.974861
   ]
  ],
- "pending": [
-  {
-   "strategy_id": "s29_smallcap_select@v1",
-   "code": "sz000002",
-   "side": "sell",
-   "weight": 0.0,
-   "reason": "s29_smallcap_select@v1:万科A自高点回撤>20%,跟踪止损",
-   "signal_date": "2026-10-27",
-   "shares": 0,
-   "sim_price": 0.0,
-   "fee": 0.0,
-   "tax": 0.0,
-   "status": "pending",
-   "_defer": 7
-  },
-  {
-   "strategy_id": "s29_smallcap_select@v1",
-   "code": "sz000002",
-   "side": "sell",
-   "weight": 0.0,
-   "reason": "s29_smallcap_select@v1:000002自高点回撤>20%,跟踪止损",
-   "signal_date": "2026-10-29",
-   "shares": 0,
-   "sim_price": 0.0,
-   "fee": 0.0,
-   "tax": 0.0,
-   "status": "pending",
-   "_defer": 6
-  }
- ],
+ "pending": [],
  "highest_nav": 1.0,
  "settled_dates": [
   "2026-07-27",
@@ -321,7 +289,8 @@
   "2026-11-17",
   "2026-11-19",
   "2026-11-24",
-  "2026-11-25"
+  "2026-11-25",
+  "2026-12-03"
  ],
  "applied_div": [],
  "aux": {}

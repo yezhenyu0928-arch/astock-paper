@@ -33,10 +33,10 @@
       "status": "healthy"
     },
     "akshare_sina": {
-      "total_calls": 32744,
+      "total_calls": 32745,
       "total_success": 27571,
       "disabled": false,
-      "disabled_until": 1795553810.9767234,
+      "disabled_until": 0,
       "health_score": 0.15,
       "status": "unhealthy"
     },
@@ -49,69 +49,69 @@
       "status": "healthy"
     },
     "baostock": {
-      "total_calls": 14743,
-      "total_success": 13620,
+      "total_calls": 14744,
+      "total_success": 13621,
       "disabled": false,
-      "disabled_until": 1795553829.646579,
-      "health_score": 0.606,
+      "disabled_until": 0,
+      "health_score": 0.75,
       "status": "degraded"
     },
     "akshare_em": {
       "total_calls": 647,
       "total_success": 270,
       "disabled": false,
-      "disabled_until": 1795553486.4267187,
-      "health_score": 0.15,
-      "status": "unhealthy"
+      "disabled_until": 0,
+      "health_score": 0.875,
+      "status": "healthy"
     },
     "baostock_hfq": {
       "total_calls": 525,
       "total_success": 453,
       "disabled": false,
       "disabled_until": 0,
-      "health_score": 0.15,
-      "status": "unhealthy"
+      "health_score": 0.875,
+      "status": "healthy"
     },
     "akshare_em_hfq": {
       "total_calls": 94,
       "total_success": 51,
       "disabled": false,
       "disabled_until": 0,
-      "health_score": 0.15,
-      "status": "unhealthy"
+      "health_score": 0.875,
+      "status": "healthy"
     },
     "tencent": {
       "total_calls": 23851,
       "total_success": 23679,
       "disabled": false,
       "disabled_until": 0,
-      "health_score": 0.75,
-      "status": "degraded"
+      "health_score": 0.875,
+      "status": "healthy"
     },
     "tushare": {
       "total_calls": 200,
       "total_success": 0,
       "disabled": false,
-      "disabled_until": 1795553513.664494,
-      "health_score": 0.15,
-      "status": "unhealthy"
+      "disabled_until": 0,
+      "health_score": 0.875,
+      "status": "healthy"
     },
     "tencent_hfq": {
       "total_calls": 32564,
       "total_success": 32523,
       "disabled": false,
       "disabled_until": 0,
-      "health_score": 0.75,
-      "status": "degraded"
+      "health_score": 0.875,
+      "status": "healthy"
     },
     "tencent_snapshot": {
-      "total_calls": 617,
-      "total_success": 615,
+      "total_calls": 629,
+      "total_success": 627,
       "disabled": false,
       "disabled_until": 0,
-      "health_score": 0.75,
+      "health_score": 0.784,
       "status": "degraded"
     }
   },
-  "saved_at": 1795555280.873616
+  "saved_at": 1796304123.6966197
 }

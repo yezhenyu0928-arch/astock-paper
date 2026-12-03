@@ -1,7 +1,7 @@
 {
  "strategy_id": "s42_sue_enriched@v1",
  "init_capital": 100000.0,
- "cash": 76115.0,
+ "cash": 77951.08,
  "positions": {
   "sh601117": {
    "code": "sh601117",
@@ -9,13 +9,6 @@
    "avg_cost": 7.79,
    "buy_date": "2026-08-06",
    "highest_close": 7.79
-  },
-  "sz000002": {
-   "code": "sz000002",
-   "shares": 600,
-   "avg_cost": 3.29,
-   "buy_date": "2026-08-06",
-   "highest_close": 4.26
   },
   "sh601878": {
    "code": "sh601878",
@@ -61,7 +54,7 @@
   }
  },
  "frozen": false,
- "nav": 0.9931,
+ "nav": 0.996741,
  "nav_history": [
   [
    "2026-07-28",
@@ -250,38 +243,13 @@
   [
    "2026-11-25",
    0.9931
+  ],
+  [
+   "2026-12-03",
+   0.996741
   ]
  ],
- "pending": [
-  {
-   "strategy_id": "s42_sue_enriched@v1",
-   "code": "sz000002",
-   "side": "sell",
-   "weight": 0.0,
-   "reason": "s42_sue_enriched@v1:万科A自高点回撤>20%,跟踪止损",
-   "signal_date": "2026-10-27",
-   "shares": 0,
-   "sim_price": 0.0,
-   "fee": 0.0,
-   "tax": 0.0,
-   "status": "pending",
-   "_defer": 7
-  },
-  {
-   "strategy_id": "s42_sue_enriched@v1",
-   "code": "sz000002",
-   "side": "sell",
-   "weight": 0.0,
-   "reason": "s42_sue_enriched@v1:000002自高点回撤>20%,跟踪止损",
-   "signal_date": "2026-10-29",
-   "shares": 0,
-   "sim_price": 0.0,
-   "fee": 0.0,
-   "tax": 0.0,
-   "status": "pending",
-   "_defer": 6
-  }
- ],
+ "pending": [],
  "highest_nav": 1.0,
  "settled_dates": [
   "2026-07-28",
@@ -330,7 +298,8 @@
   "2026-11-17",
   "2026-11-19",
   "2026-11-24",
-  "2026-11-25"
+  "2026-11-25",
+  "2026-12-03"
  ],
  "applied_div": [],
  "aux": {}

@@ -62,3 +62,7 @@ signal_date,trade_date,strategy_id,code,side,shares,sim_price,fee,tax,status,rea
 2026-09-17,2026-09-23,s29_smallcap_select@v1,sh601238,sell,0,0.0,0.0,0.0,cancelled,"s29_smallcap_select@v1:广汽集团当日跌停(触及跌停价, 流动性/弱势风险, 结构性排雷),清仓[无持仓,跳过]",
 2026-09-18,2026-09-23,s29_smallcap_select@v1,sh601238,sell,0,0.0,0.0,0.0,cancelled,"s29_smallcap_select@v1:广汽集团当日跌停(触及跌停价, 流动性/弱势风险, 结构性排雷),清仓[无持仓,跳过]",
 2026-09-22,2026-09-23,s29_smallcap_select@v1,sh601238,sell,0,0.0,0.0,0.0,cancelled,"s29_smallcap_select@v1:广汽集团当日跌停(触及跌停价, 流动性/弱势风险, 结构性排雷),清仓[无持仓,跳过]",
+2026-10-27,2026-12-03,s29_smallcap_select@v1,sz000002,sell,600,3.07,5.0,0.92,filled,"s29_smallcap_select@v1:万科A自高点回撤>20%,跟踪止损",
+2026-10-29,2026-12-03,s29_smallcap_select@v1,sz000002,sell,0,0.0,0.0,0.0,cancelled,"s29_smallcap_select@v1:000002自高点回撤>20%,跟踪止损[无持仓,跳过]",
+2026-10-27,2026-12-03,s42_sue_enriched@v1,sz000002,sell,600,3.07,5.0,0.92,filled,"s42_sue_enriched@v1:万科A自高点回撤>20%,跟踪止损",
+2026-10-29,2026-12-03,s42_sue_enriched@v1,sz000002,sell,0,0.0,0.0,0.0,cancelled,"s42_sue_enriched@v1:000002自高点回撤>20%,跟踪止损[无持仓,跳过]",
