@@ -33,7 +33,7 @@
       "status": "healthy"
     },
     "akshare_sina": {
-      "total_calls": 32745,
+      "total_calls": 32746,
       "total_success": 27571,
       "disabled": false,
       "disabled_until": 0,
@@ -49,8 +49,8 @@
       "status": "healthy"
     },
     "baostock": {
-      "total_calls": 14744,
-      "total_success": 13621,
+      "total_calls": 14745,
+      "total_success": 13622,
       "disabled": false,
       "disabled_until": 0,
       "health_score": 0.75,
@@ -105,13 +105,13 @@
       "status": "healthy"
     },
     "tencent_snapshot": {
-      "total_calls": 629,
-      "total_success": 627,
+      "total_calls": 641,
+      "total_success": 639,
       "disabled": false,
       "disabled_until": 0,
-      "health_score": 0.784,
+      "health_score": 0.75,
       "status": "degraded"
     }
   },
-  "saved_at": 1796304123.6966197
+  "saved_at": 1796961720.5636132
 }
