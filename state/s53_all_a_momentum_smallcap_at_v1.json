@@ -68,7 +68,7 @@
   }
  },
  "frozen": false,
- "nav": 1.05414,
+ "nav": 1.05007,
  "nav_history": [
   [
    "2026-08-03",
@@ -261,9 +261,28 @@
   [
    "2026-12-17",
    1.05414
+  ],
+  [
+   "2026-12-18",
+   1.05007
   ]
  ],
- "pending": [],
+ "pending": [
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sz000776",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "黑天鹅强卖:财务造假",
+   "signal_date": "2026-12-18",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  }
+ ],
  "highest_nav": 1.08111,
  "settled_dates": [
   "2026-08-03",
@@ -313,7 +332,8 @@
   "2026-12-03",
   "2026-12-11",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "applied_div": [],
  "aux": {}
