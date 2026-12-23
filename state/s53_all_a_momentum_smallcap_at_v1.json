@@ -68,7 +68,7 @@
   }
  },
  "frozen": false,
- "nav": 1.05299,
+ "nav": 1.05893,
  "nav_history": [
   [
    "2026-08-03",
@@ -273,6 +273,10 @@
   [
    "2026-12-23",
    1.05299
+  ],
+  [
+   "2026-12-24",
+   1.05893
   ]
  ],
  "pending": [
@@ -288,7 +292,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 2
+   "_defer": 3
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -302,7 +306,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 1
+   "_defer": 2
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -311,6 +315,20 @@
    "weight": 0.0,
    "reason": "黑天鹅强卖:财务造假",
    "signal_date": "2026-12-23",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 1
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sz000776",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "黑天鹅强卖:财务造假",
+   "signal_date": "2026-12-24",
    "shares": 0,
    "sim_price": 0.0,
    "fee": 0.0,
@@ -371,7 +389,8 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "applied_div": [],
  "aux": {}
