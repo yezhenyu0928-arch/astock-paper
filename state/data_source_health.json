@@ -33,11 +33,11 @@
       "status": "healthy"
     },
     "akshare_sina": {
-      "total_calls": 37796,
+      "total_calls": 39147,
       "total_success": 27571,
       "disabled": false,
-      "disabled_until": 1798047092.1470292,
-      "health_score": 0.0,
+      "disabled_until": 1798491912.0697858,
+      "health_score": 0.15,
       "status": "unhealthy"
     },
     "sina_etf": {
@@ -49,18 +49,18 @@
       "status": "healthy"
     },
     "baostock": {
-      "total_calls": 19817,
-      "total_success": 17656,
+      "total_calls": 21170,
+      "total_success": 18823,
       "disabled": false,
-      "disabled_until": 1798047109.6868463,
-      "health_score": 0.0,
-      "status": "unhealthy"
+      "disabled_until": 1798491930.3903873,
+      "health_score": 0.558,
+      "status": "degraded"
     },
     "akshare_em": {
-      "total_calls": 682,
+      "total_calls": 693,
       "total_success": 270,
       "disabled": false,
-      "disabled_until": 1798046725.7399583,
+      "disabled_until": 1798491513.8761098,
       "health_score": 0.15,
       "status": "unhealthy"
     },
@@ -81,37 +81,37 @@
       "status": "healthy"
     },
     "tencent": {
-      "total_calls": 28923,
-      "total_success": 28722,
+      "total_calls": 30276,
+      "total_success": 30072,
       "disabled": false,
       "disabled_until": 0,
       "health_score": 0.75,
       "status": "degraded"
     },
     "tushare": {
-      "total_calls": 228,
+      "total_calls": 231,
       "total_success": 0,
       "disabled": false,
-      "disabled_until": 1798046756.910024,
+      "disabled_until": 1798491559.0928333,
       "health_score": 0.15,
       "status": "unhealthy"
     },
     "tencent_hfq": {
-      "total_calls": 37607,
-      "total_success": 37566,
+      "total_calls": 38957,
+      "total_success": 38916,
       "disabled": false,
       "disabled_until": 0,
       "health_score": 0.75,
       "status": "degraded"
     },
     "tencent_snapshot": {
-      "total_calls": 713,
-      "total_success": 711,
+      "total_calls": 725,
+      "total_success": 723,
       "disabled": false,
       "disabled_until": 0,
       "health_score": 0.75,
       "status": "degraded"
     }
   },
-  "saved_at": 1798046809.6869297
+  "saved_at": 1798494036.2187421
 }

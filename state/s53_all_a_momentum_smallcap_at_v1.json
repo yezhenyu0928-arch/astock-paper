@@ -68,7 +68,7 @@
   }
  },
  "frozen": false,
- "nav": 1.05893,
+ "nav": 1.06287,
  "nav_history": [
   [
    "2026-08-03",
@@ -277,6 +277,10 @@
   [
    "2026-12-24",
    1.05893
+  ],
+  [
+   "2026-12-29",
+   1.06287
   ]
  ],
  "pending": [
@@ -292,7 +296,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 3
+   "_defer": 4
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -306,7 +310,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 2
+   "_defer": 3
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -320,7 +324,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 1
+   "_defer": 2
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -334,7 +338,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 0
+   "_defer": 1
   }
  ],
  "highest_nav": 1.08111,
@@ -390,7 +394,8 @@
   "2026-12-18",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-29"
  ],
  "applied_div": [],
  "aux": {}
