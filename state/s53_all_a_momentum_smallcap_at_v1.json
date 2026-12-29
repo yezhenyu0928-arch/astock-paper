@@ -36,7 +36,7 @@
    "shares": 300,
    "avg_cost": 11.7,
    "buy_date": "2026-08-06",
-   "highest_close": 13.7
+   "highest_close": 13.73
   },
   "sh601077": {
    "code": "sh601077",
@@ -68,7 +68,7 @@
   }
  },
  "frozen": false,
- "nav": 1.06287,
+ "nav": 1.06591,
  "nav_history": [
   [
    "2026-08-03",
@@ -281,6 +281,10 @@
   [
    "2026-12-29",
    1.06287
+  ],
+  [
+   "2026-12-30",
+   1.06591
   ]
  ],
  "pending": [
@@ -296,7 +300,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 4
+   "_defer": 5
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -310,7 +314,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 3
+   "_defer": 4
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -324,7 +328,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 2
+   "_defer": 3
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -338,7 +342,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 1
+   "_defer": 2
   }
  ],
  "highest_nav": 1.08111,
@@ -395,7 +399,8 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "applied_div": [],
  "aux": {}
