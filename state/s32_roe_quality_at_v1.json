@@ -8,7 +8,7 @@
    "shares": 300,
    "avg_cost": 6.85,
    "buy_date": "2026-08-06",
-   "highest_close": 6.92
+   "highest_close": 7.05
   },
   "sh601398": {
    "code": "sh601398",
@@ -36,7 +36,7 @@
    "shares": 100,
    "avg_cost": 5.24,
    "buy_date": "2026-08-06",
-   "highest_close": 6.34
+   "highest_close": 6.45
   },
   "sz000651": {
    "code": "sz000651",
@@ -64,11 +64,11 @@
    "shares": 1800,
    "avg_cost": 4.99,
    "buy_date": "2026-08-06",
-   "highest_close": 5.9
+   "highest_close": 5.92
   }
  },
  "frozen": false,
- "nav": 1.05186,
+ "nav": 1.05752,
  "nav_history": [
   [
    "2026-07-27",
@@ -301,9 +301,140 @@
   [
    "2026-12-30",
    1.05186
+  ],
+  [
+   "2026-12-31",
+   1.05752
   ]
  ],
- "pending": [],
+ "pending": [
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sh600015",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600015无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sh601398",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601398无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sz000001",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:000001无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sh601988",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601988无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sh600018",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600018无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sz000651",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:000651无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sh600019",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600019无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sh601229",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601229无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s32_roe_quality@v1",
+   "code": "sh601658",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601658无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  }
+ ],
  "highest_nav": 1.06478,
  "settled_dates": [
   "2026-07-27",
@@ -363,7 +494,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "applied_div": [],
  "aux": {}

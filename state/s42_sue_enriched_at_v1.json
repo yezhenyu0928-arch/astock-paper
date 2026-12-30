@@ -22,7 +22,7 @@
    "shares": 300,
    "avg_cost": 6.51,
    "buy_date": "2026-08-06",
-   "highest_close": 7.43
+   "highest_close": 7.47
   },
   "sh600061": {
    "code": "sh600061",
@@ -43,7 +43,7 @@
    "shares": 200,
    "avg_cost": 18.02,
    "buy_date": "2026-08-06",
-   "highest_close": 21.71
+   "highest_close": 21.87
   },
   "sh600027": {
    "code": "sh600027",
@@ -54,7 +54,7 @@
   }
  },
  "frozen": false,
- "nav": 1.001381,
+ "nav": 1.004001,
  "nav_history": [
   [
    "2026-07-28",
@@ -283,10 +283,113 @@
   [
    "2026-12-30",
    1.001381
+  ],
+  [
+   "2026-12-31",
+   1.004001
   ]
  ],
- "pending": [],
- "highest_nav": 1.0014508,
+ "pending": [
+  {
+   "strategy_id": "s42_sue_enriched@v1",
+   "code": "sh601117",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601117无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s42_sue_enriched@v1",
+   "code": "sh601878",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601878无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s42_sue_enriched@v1",
+   "code": "sh601077",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601077无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s42_sue_enriched@v1",
+   "code": "sh600061",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600061无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s42_sue_enriched@v1",
+   "code": "sh600233",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600233无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s42_sue_enriched@v1",
+   "code": "sh601838",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601838无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s42_sue_enriched@v1",
+   "code": "sh600027",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600027无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  }
+ ],
+ "highest_nav": 1.0040008,
  "settled_dates": [
   "2026-07-28",
   "2026-07-29",
@@ -344,7 +447,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "applied_div": [],
  "aux": {}

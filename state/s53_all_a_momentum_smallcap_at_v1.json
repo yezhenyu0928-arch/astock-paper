@@ -36,21 +36,21 @@
    "shares": 300,
    "avg_cost": 11.7,
    "buy_date": "2026-08-06",
-   "highest_close": 13.73
+   "highest_close": 13.83
   },
   "sh601077": {
    "code": "sh601077",
    "shares": 300,
    "avg_cost": 6.51,
    "buy_date": "2026-08-06",
-   "highest_close": 7.43
+   "highest_close": 7.47
   },
   "sh601658": {
    "code": "sh601658",
    "shares": 1600,
    "avg_cost": 4.99,
    "buy_date": "2026-08-06",
-   "highest_close": 5.9
+   "highest_close": 5.92
   },
   "sz000001": {
    "code": "sz000001",
@@ -68,7 +68,7 @@
   }
  },
  "frozen": false,
- "nav": 1.06591,
+ "nav": 1.07114,
  "nav_history": [
   [
    "2026-08-03",
@@ -285,6 +285,10 @@
   [
    "2026-12-30",
    1.06591
+  ],
+  [
+   "2026-12-31",
+   1.07114
   ]
  ],
  "pending": [
@@ -300,7 +304,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 5
+   "_defer": 6
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -314,7 +318,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 4
+   "_defer": 5
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -328,7 +332,7 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 3
+   "_defer": 4
   },
   {
    "strategy_id": "s53_all_a_momentum_smallcap@v1",
@@ -342,7 +346,133 @@
    "fee": 0.0,
    "tax": 0.0,
    "status": "pending",
-   "_defer": 2
+   "_defer": 3
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sh601398",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601398无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sh601939",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601939无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sh601988",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601988无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sz000776",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:000776无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sh600919",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600919无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sh601077",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601077无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sh601658",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601658无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sz000001",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:000001无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s53_all_a_momentum_smallcap@v1",
+   "code": "sh600233",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600233无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
   }
  ],
  "highest_nav": 1.08111,
@@ -400,7 +530,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "applied_div": [],
  "aux": {}

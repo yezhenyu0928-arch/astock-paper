@@ -54,7 +54,7 @@
   }
  },
  "frozen": false,
- "nav": 0.98212,
+ "nav": 0.98414,
  "nav_history": [
   [
    "2026-07-27",
@@ -287,9 +287,112 @@
   [
    "2026-12-30",
    0.98212
+  ],
+  [
+   "2026-12-31",
+   0.98414
   ]
  ],
- "pending": [],
+ "pending": [
+  {
+   "strategy_id": "s26_microcap@v1",
+   "code": "sh600061",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600061无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s26_microcap@v1",
+   "code": "sh601878",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601878无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s26_microcap@v1",
+   "code": "sh601117",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601117无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s26_microcap@v1",
+   "code": "sz002236",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:002236无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s26_microcap@v1",
+   "code": "sh600023",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600023无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s26_microcap@v1",
+   "code": "sh601901",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:601901无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  },
+  {
+   "strategy_id": "s26_microcap@v1",
+   "code": "sh600918",
+   "side": "sell",
+   "weight": 0.0,
+   "reason": "激进小盘:600918无候选/黑天鹅,清仓",
+   "signal_date": "2026-12-31",
+   "shares": 0,
+   "sim_price": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "status": "pending",
+   "_defer": 0
+  }
+ ],
  "highest_nav": 1.0,
  "settled_dates": [
   "2026-07-27",
@@ -349,7 +452,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "applied_div": [],
  "aux": {}
